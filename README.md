@@ -50,6 +50,7 @@ Place for LeetCode Solutions
 | [0493-reverse-pairs](https://github.com/StealBird/LeetCode_Solutions/tree/master/0493-reverse-pairs) |
 | [0496-next-greater-element-i](https://github.com/StealBird/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/StealBird/LeetCode_Solutions/tree/master/0500-keyboard-row) |
+| [0503-next-greater-element-ii](https://github.com/StealBird/LeetCode_Solutions/tree/master/0503-next-greater-element-ii) |
 | [0540-single-element-in-a-sorted-array](https://github.com/StealBird/LeetCode_Solutions/tree/master/0540-single-element-in-a-sorted-array) |
 | [0704-binary-search](https://github.com/StealBird/LeetCode_Solutions/tree/master/0704-binary-search) |
 | [0875-koko-eating-bananas](https://github.com/StealBird/LeetCode_Solutions/tree/master/0875-koko-eating-bananas) |
@@ -322,6 +323,7 @@ Place for LeetCode Solutions
 | [0225-implement-stack-using-queues](https://github.com/StealBird/LeetCode_Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/StealBird/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
 | [0496-next-greater-element-i](https://github.com/StealBird/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/StealBird/LeetCode_Solutions/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/StealBird/LeetCode_Solutions/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/StealBird/LeetCode_Solutions/tree/master/0856-score-of-parentheses) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/StealBird/LeetCode_Solutions/tree/master/0921-minimum-add-to-make-parentheses-valid) |
@@ -445,4 +447,5 @@ Place for LeetCode Solutions
 |  |
 | ------- |
 | [0496-next-greater-element-i](https://github.com/StealBird/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
+| [0503-next-greater-element-ii](https://github.com/StealBird/LeetCode_Solutions/tree/master/0503-next-greater-element-ii) |
 <!---LeetCode Topics End-->
