@@ -1,25 +1,18 @@
 class Solution:
-    def nextPermutation(self, nums: List[int]) -> None:
+    def nextPermutation(self, nums: list[int]) -> None:
+        i = len(nums) - 1
+        while i > 0 and nums[i-1] >= nums[i]:
+            i -= 1
         
-
-        ind = -1
-
-        for i in range(len(nums)-2, -1, -1):
-            if nums[i]<nums[i+1]:
-                ind = i
-                break
-        
-        if ind == -1:
+        if i == 0:
             nums.reverse()
-            return nums
+            return
+        
+        j = len(nums) - 1
+        while j >= i and nums[j] <= nums[i-1]:
+            j -= 1
+        
+        nums[i-1], nums[j] = nums[j], nums[i-1]
 
-        for i in range(len(nums)-1, ind, -1):
-            if nums[i] > nums[ind]:
-                nums[i],nums[ind] = nums[ind],nums[i]
-                break
-        nums[ind+1:] = reversed(nums[ind + 1:])
-        
-        return nums
-        
-       
+        nums[i:] = reversed(nums[i:])
         
