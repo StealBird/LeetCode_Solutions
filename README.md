@@ -231,6 +231,7 @@ Place for LeetCode Solutions
 | [0242-valid-anagram](https://github.com/StealBird/LeetCode_Solutions/tree/master/0242-valid-anagram) |
 | [0301-remove-invalid-parentheses](https://github.com/StealBird/LeetCode_Solutions/tree/master/0301-remove-invalid-parentheses) |
 | [0344-reverse-string](https://github.com/StealBird/LeetCode_Solutions/tree/master/0344-reverse-string) |
+| [0394-decode-string](https://github.com/StealBird/LeetCode_Solutions/tree/master/0394-decode-string) |
 | [0451-sort-characters-by-frequency](https://github.com/StealBird/LeetCode_Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0500-keyboard-row](https://github.com/StealBird/LeetCode_Solutions/tree/master/0500-keyboard-row) |
 | [0678-valid-parenthesis-string](https://github.com/StealBird/LeetCode_Solutions/tree/master/0678-valid-parenthesis-string) |
@@ -248,6 +249,7 @@ Place for LeetCode Solutions
 | [0206-reverse-linked-list](https://github.com/StealBird/LeetCode_Solutions/tree/master/0206-reverse-linked-list) |
 | [0224-basic-calculator](https://github.com/StealBird/LeetCode_Solutions/tree/master/0224-basic-calculator) |
 | [0234-palindrome-linked-list](https://github.com/StealBird/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/StealBird/LeetCode_Solutions/tree/master/0394-decode-string) |
 | [0509-fibonacci-number](https://github.com/StealBird/LeetCode_Solutions/tree/master/0509-fibonacci-number) |
 ## Memoization
 |  |
@@ -326,6 +328,7 @@ Place for LeetCode Solutions
 | [0224-basic-calculator](https://github.com/StealBird/LeetCode_Solutions/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/StealBird/LeetCode_Solutions/tree/master/0225-implement-stack-using-queues) |
 | [0234-palindrome-linked-list](https://github.com/StealBird/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
+| [0394-decode-string](https://github.com/StealBird/LeetCode_Solutions/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/StealBird/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
 | [0503-next-greater-element-ii](https://github.com/StealBird/LeetCode_Solutions/tree/master/0503-next-greater-element-ii) |
 | [0678-valid-parenthesis-string](https://github.com/StealBird/LeetCode_Solutions/tree/master/0678-valid-parenthesis-string) |
