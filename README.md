@@ -266,6 +266,7 @@ Place for LeetCode Solutions
 |  |
 | ------- |
 | [0056-merge-intervals](https://github.com/StealBird/LeetCode_Solutions/tree/master/0056-merge-intervals) |
+| [0075-sort-colors](https://github.com/StealBird/LeetCode_Solutions/tree/master/0075-sort-colors) |
 ## Binary Indexed Tree
 |  |
 | ------- |
@@ -464,4 +465,8 @@ Place for LeetCode Solutions
 |  |
 | ------- |
 | [0901-online-stock-span](https://github.com/StealBird/LeetCode_Solutions/tree/master/0901-online-stock-span) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/StealBird/LeetCode_Solutions/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
