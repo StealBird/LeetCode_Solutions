@@ -328,6 +328,7 @@ Place for LeetCode Solutions
 | [0155-min-stack](https://github.com/StealBird/LeetCode_Solutions/tree/master/0155-min-stack) |
 | [0224-basic-calculator](https://github.com/StealBird/LeetCode_Solutions/tree/master/0224-basic-calculator) |
 | [0225-implement-stack-using-queues](https://github.com/StealBird/LeetCode_Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/StealBird/LeetCode_Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0234-palindrome-linked-list](https://github.com/StealBird/LeetCode_Solutions/tree/master/0234-palindrome-linked-list) |
 | [0394-decode-string](https://github.com/StealBird/LeetCode_Solutions/tree/master/0394-decode-string) |
 | [0496-next-greater-element-i](https://github.com/StealBird/LeetCode_Solutions/tree/master/0496-next-greater-element-i) |
@@ -449,11 +450,13 @@ Place for LeetCode Solutions
 | ------- |
 | [0155-min-stack](https://github.com/StealBird/LeetCode_Solutions/tree/master/0155-min-stack) |
 | [0225-implement-stack-using-queues](https://github.com/StealBird/LeetCode_Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/StealBird/LeetCode_Solutions/tree/master/0232-implement-queue-using-stacks) |
 | [0901-online-stock-span](https://github.com/StealBird/LeetCode_Solutions/tree/master/0901-online-stock-span) |
 ## Queue
 |  |
 | ------- |
 | [0225-implement-stack-using-queues](https://github.com/StealBird/LeetCode_Solutions/tree/master/0225-implement-stack-using-queues) |
+| [0232-implement-queue-using-stacks](https://github.com/StealBird/LeetCode_Solutions/tree/master/0232-implement-queue-using-stacks) |
 ## Monotonic Stack
 |  |
 | ------- |
